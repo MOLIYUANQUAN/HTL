@@ -4,7 +4,7 @@
 
 按当前环境里有什么，从上往下选第一个能用的：
 
-1. **对话里直接显示的可视化工具**（Claude 桌面版、claude.ai 里叫 visualize，工具名结尾是 `show_widget`）。最快，用户不用离开对话，手机上也能看。第一次用之前先调用它的 `read_me`：图选 `diagram` 模块，动画和交互选 `interactive`，在手机上把 `platform` 设成 `mobile`。按它给的规则写：静态图用 SVG，动画和交互用 HTML 加 SVG 加 JS。
+1. **对话里直接显示的可视化工具**（Claude 桌面版、claude.ai 里叫 visualize，工具名结尾是 `show_widget`）。最快，用户不用离开对话，手机上也能看。如果你是被派出去干活的子代理，图不一定能到用户面前，就同时把代码存成文件，在消息里写上路径。第一次用之前先调用它的 `read_me`：图选 `diagram` 模块，动画和交互选 `interactive`，在手机上把 `platform` 设成 `mobile`。按它给的规则写：静态图用 SVG，动画和交互用 HTML 加 SVG 加 JS。
 2. **Artifact（网页）**：有 claude-artifacts 工具时，做成单页 HTML 发布，给用户链接。适合想存下来以后再看的。第一次发布前按它的要求读一下 `guide`。
 3. **本地 HTML 文件**：只有终端的时候，写一个不依赖外部资源的单个 HTML 文件，用发文件的工具（SendUserFile 或 present_files）发给用户，或者告诉用户用浏览器打开。
 4. **纯文字图**：上面都没有时，用 ASCII 图或 Mermaid 代码块。
