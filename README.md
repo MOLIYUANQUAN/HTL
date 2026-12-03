@@ -11,6 +11,8 @@
 5. 再问下一题，如此反复，难度跟着你的回答调整。
 6. 学完做 3 道小测，总结自动写进 Google Drive 的 `HTL` 文件夹。
 
+同一个点反复不懂时，Claude 会换成看得见的方式：画图、分步动画、能拖滑块的交互，你要的话也可以做视频。出图以后还是先让你看图猜，再告诉你对不对。
+
 ## 为什么这样设计
 
 - **先猜再看答案。** 学习的信号来自"我以为的"和"实际的"之间的差距，跟强化学习里的预测误差一样。
@@ -53,6 +55,7 @@ git clone https://github.com/MOLIYUANQUAN/HTL.git ~/.claude/skills/htl
 | 文件 | 内容 |
 |---|---|
 | `SKILL.md` | 教法本身：每轮的格式、怎么举例、怎么出题、什么时候结束 |
+| `references/visuals.md` | 反复不懂时怎么画图、做动画、做交互、做视频 |
 | `references/google-doc.md` | 怎么写总结文档、怎么维护总表 |
 | `references/evolve.md` | 怎么根据复习成绩改进教法 |
 | `references/pitfalls.md` | 只出现过一次、还没验证的观察 |
